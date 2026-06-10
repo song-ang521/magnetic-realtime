@@ -1,0 +1,11 @@
+venv_magnet/
+venv/
+myenv/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
+.DS_Store
+*.pt
+thumbs.db
